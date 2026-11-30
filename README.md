@@ -57,6 +57,10 @@ npm run dev                              # http://localhost:8787 and /admin
 npm test
 ```
 
+## Where the search stands
+
+As of Nov 30, 2026: **569 applications, 1 interview, 82 rejections and 487 awaiting a reply.** About 276 were submitted fully by the agents. Snapshot and timeline: **[docs/STATUS.md](docs/STATUS.md)**. What 11 weeks taught me: **[docs/LESSONS_LEARNED.md](docs/LESSONS_LEARNED.md)**.
+
 Deploy details: [docs/DEPLOY.md](docs/DEPLOY.md). API reference: [docs/API.md](docs/API.md). Data model: [docs/DATA_MODEL.md](docs/DATA_MODEL.md). What's next: [docs/ROADMAP.md](docs/ROADMAP.md).
 
 ## Privacy by design

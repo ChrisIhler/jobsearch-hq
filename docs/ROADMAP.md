@@ -4,7 +4,10 @@
 1. **Email sync on every run:** scheduled agents already read Gmail and Outlook. Have each run post `confirmation`, `interview_invite`, `assessment` and `rejection` events so "Confirmed by email" and "No confirmation" stay current.
 2. **Interview prep loop:** each run checks `GET /api/interviews` for `prep_status = requested`, writes a one-page brief (company, product, recent news, the role's must-haves mapped to Chris's verified stories, questions to ask) and sets it to `ready`.
 3. **Post-interview prompt:** the evening agent asks for a 1–5 rating and notes on any interview that happened that day, and records them.
-4. **Custom domain:** `chrisihler.dev` (about $11 the first year) for the portfolio.
+4. **Normalize categories:** map the free-text `roles.category` values the agents wrote ("PM", "pm", "Project Management"...) to the 8 canonical categories, and validate on `POST /api/roles`.
+5. **Application caps:** track per-employer caps (e.g. 10 active applications) and show used/available slots in the admin.
+6. **Outreach tracking:** log recruiter and referral messages as their own event kind so response rates can be compared with cold applications.
+7. **Custom domain:** `chrisihler.dev` (about $11 the first year) for the portfolio.
 
 ## Career profile (planned core feature)
 The part that makes tailored applications possible: one verified source of truth about the person.
